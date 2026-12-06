@@ -1,0 +1,73 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Arni Asgeirsson": {},
+    "Sander Nieuwenhuis": {
+      "orcid": "0000-0003-2418-3879"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.5170567.v2",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001253",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001253",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1016/j.cognition.2017.07.001",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Data accompanying: Ásgeirsson, Á.G. & Nieuwenhuis, S. (2017). No arousal-biased competition in focused visuospatial attention. Cognition, 168, 191-204.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "1.65 GB (8 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "EEG recordings from an event-related potential experiment (Experiment 1B) accompanying a study on whether emotional arousal biases competition in focused visuospatial attention. This BIDS conversion contains 6 participants recorded with a Biosemi system at 256 Hz during a task labeled 'pa'. The original release also included behavioral and eye-tracking data from other experiments, which are not part of this deposit.",
+  "methods_description": "EEG was recorded with a Biosemi system and stored as BDF files, with a sampling frequency of 256 Hz. The BIDS conversion left the signals unmodified and anonymised only the header fields.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "event-related potentials"
+    },
+    {
+      "term": "arousal"
+    },
+    {
+      "term": "visuospatial attention"
+    },
+    {
+      "term": "Attention",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
+    }
+  ],
+  "source_hash": "c2d16ae7bc3f2b206cf270a97b5c2f01714a46722a58e51d8e3dc6c158f6f66e"
+}

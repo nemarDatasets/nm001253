@@ -1,5 +1,5 @@
 {
-  "Name": "Data accompanying: Ásgeirsson, Á.G. & Nieuwenhuis, S. (2017). No arousal-biased competition in focused visuospatial attention. Cognition, 168, 191-204.",
+  "Name": "Data accompanying: \u00c1sgeirsson, \u00c1.G. & Nieuwenhuis, S. (2017). No arousal-biased competition in focused visuospatial attention. Cognition, 168, 191-204.",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -17,5 +17,8 @@
     "https://figshare.com/articles/dataset/Data_accompanying_sgeirsson_G_Nieuwenhuis_S_in_press_No_arousal-biased_competition_in_focused_visuospatial_attention_Cognition_/5170567/2"
   ],
   "Version": "1.0.1",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "EthicsApprovals": [
+    "exempt: no ethics approval statement was found in the upstream registry record or linked publication."
+  ]
 }

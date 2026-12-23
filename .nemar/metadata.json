@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data accompanying: Ásgeirsson, Á.G. & Nieuwenhuis, S. (2017). No arousal-biased competition in focused visuospatial attention. Cognition, 168, 191-204.",
-  "description": "This dataset contains BioSemi EEG recordings from six participants performing Experiment 1B of a study on arousal and visuospatial attention. Participants identified a target letter that followed emotionally arousing or neutral pictures, at a short (1200 ms) or long (1800 ms) interval. The data accompany a Cognition article reporting no arousal-biased competition in focused visuospatial attention.",
-  "methods_description": "64-channel scalp EEG recorded with a BioSemi system at 256 Hz, plus horizontal and vertical EOG and external channels. Triggers on the Status channel code distractor condition and picture type (neutral, unpleasant, pleasant) with short or long SOA. BDF files were copied unfiltered, with only header fields anonymised.",
+  "description": "Raw BIDS-formatted EEG recordings from Experiment 1B of a study on whether emotional arousal biases competition in focused visuospatial attention. Six participants performed a letter identification task preceded by emotionally arousing or neutral pictures, with short or long intervals and different distractor conditions. The recordings are BioSemi BDF files with 64 scalp channels, EOG and external channels, and trigger codes on the Status channel.",
+  "methods_description": "EEG was recorded with a BioSemi system at 256 Hz (73 channels: 64 scalp, horizontal and vertical EOG, external channels, Status trigger channel). Participants identified a target letter after emotionally arousing or neutral pictures, with short (1200 ms) or long (1800 ms) intervals and target-alone, homogeneous-distractor or salient-distractor displays. BDF files were copied without filtering or resampling; only header identifying fields were anonymised.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -74,5 +74,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "e22fdc39e8a1f58239d7694761ea6f3e027ee9834d89cbc74aaa426c80a43b46"
+  "source_hash": "a6422c2f71dfb56914ff8d01e4f7649ad3853a3a7ecd4af28fa5add267467030"
 }

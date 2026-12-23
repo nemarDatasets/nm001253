@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data accompanying: Ásgeirsson, Á.G. & Nieuwenhuis, S. (2017). No arousal-biased competition in focused visuospatial attention. Cognition, 168, 191-204.",
-  "description": "EEG recordings from an event-related potential experiment (Experiment 1B) accompanying a study on whether arousal biases competition in focused visuospatial attention. The BIDS deposit contains 6 Biosemi BDF recordings sampled at 256 Hz. The upstream record also holds behavioral and eye tracking data from other experiments, which are not part of this deposit.",
-  "methods_description": "EEG was recorded with a BioSemi system at 256 Hz and stored as BDF files. The files were converted to BIDS without changing the signal values.",
+  "description": "This dataset contains raw BioSemi EEG recordings from Experiment 1B of Ásgeirsson and Nieuwenhuis (2017), which tested whether emotionally arousing pictures bias competition in focused visuospatial attention. Six participants performed a letter identification task preceded by arousing or neutral pictures, with short or long intervals. The recordings include 64 scalp channels, EOG channels, and a Status trigger channel, sampled at 256 Hz.",
+  "methods_description": "EEG was recorded with a BioSemi system at 256 Hz from 64 scalp channels, with horizontal and vertical EOG and additional external channels. Participants identified a letter target (alone, with homogeneous distractors, or with a salient distractor) after emotionally arousing or neutral pictures, at a short (1200 ms) or long (1800 ms) interval. Trial and condition codes are stored in the Status trigger channel. BDF files are unfiltered, with only header identifying fields anonymised.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,15 +17,6 @@
       "term": "EEG"
     },
     {
-      "term": "event-related potentials"
-    },
-    {
-      "term": "visuospatial attention"
-    },
-    {
-      "term": "arousal"
-    },
-    {
       "term": "Attention",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
@@ -34,6 +25,15 @@
       "term": "Arousal",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D001143"
+    },
+    {
+      "term": "visuospatial attention"
+    },
+    {
+      "term": "emotional pictures"
+    },
+    {
+      "term": "letter identification task"
     }
   ],
   "related_identifiers": [
@@ -74,5 +74,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "2c19a80fb09bbe975f1f67b8e148e4493ba730d56041d2acd1186c80bff03e78"
+  "source_hash": "3349f6f22c0d52dbeac014f21c7886aadccc61954b4623576b91760a143cdf11"
 }

@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data accompanying: Ásgeirsson, Á.G. & Nieuwenhuis, S. (2017). No arousal-biased competition in focused visuospatial attention. Cognition, 168, 191-204.",
-  "description": "This dataset contains raw BioSemi EEG recordings from Experiment 1B of Ásgeirsson and Nieuwenhuis (2017), which tested whether emotionally arousing pictures bias competition in focused visuospatial attention. Six participants performed a letter identification task preceded by arousing or neutral pictures, with short or long intervals. The recordings include 64 scalp channels, EOG channels, and a Status trigger channel, sampled at 256 Hz.",
-  "methods_description": "EEG was recorded with a BioSemi system at 256 Hz from 64 scalp channels, with horizontal and vertical EOG and additional external channels. Participants identified a letter target (alone, with homogeneous distractors, or with a salient distractor) after emotionally arousing or neutral pictures, at a short (1200 ms) or long (1800 ms) interval. Trial and condition codes are stored in the Status trigger channel. BDF files are unfiltered, with only header identifying fields anonymised.",
+  "description": "This dataset contains BioSemi EEG recordings from six participants performing Experiment 1B of a study on arousal and visuospatial attention. Participants identified a target letter that followed emotionally arousing or neutral pictures, at a short (1200 ms) or long (1800 ms) interval. The data accompany a Cognition article reporting no arousal-biased competition in focused visuospatial attention.",
+  "methods_description": "64-channel scalp EEG recorded with a BioSemi system at 256 Hz, plus horizontal and vertical EOG and external channels. Triggers on the Status channel code distractor condition and picture type (neutral, unpleasant, pleasant) with short or long SOA. BDF files were copied unfiltered, with only header fields anonymised.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -74,5 +74,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "3349f6f22c0d52dbeac014f21c7886aadccc61954b4623576b91760a143cdf11"
+  "source_hash": "e22fdc39e8a1f58239d7694761ea6f3e027ee9834d89cbc74aaa426c80a43b46"
 }

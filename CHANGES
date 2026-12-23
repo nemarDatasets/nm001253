@@ -2,6 +2,7 @@
   - Ethics approval statement quoted from the article (replaces the earlier exemption text).
   - Rewrote README: Experiment 1B description, channel and trigger code key from the upstream DATA readme.
   - EOG and external channels retyped; added LICENSE file.
+  - Added events.tsv from the Status channel triggers and a regenerated quality-control report.
 
 1.0.1	2026-12-15
   - normalized SourceDatasets DOI to bare identifier.

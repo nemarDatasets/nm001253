@@ -15,7 +15,7 @@ Six participants (5 female, aged 21-24) performed a letter identification task p
 64 scalp EEG channels, `EXG1`/`EXG2` horizontal EOG, `EXG3`/`EXG4` vertical EOG, `EXG5`-`EXG8` external channels without a per-channel description upstream, and the BioSemi `Status` trigger channel. The upstream DATA readme states that channel F5 was switched with Pz because of a faulty electrode; channel names are left as stored in the files.
 
 ## Trigger codes (Status channel)
-From the upstream DATA readme. At the start of each trial: 1 = target alone, 2 = homogeneous distractors, 3 = salient distractor. At target appearance: "11 = short SOA neutral; 12 = short SOA, unpleasant; 13 = short SOA, pleasant; 21 = short SOA neutral; 22 = long SOA, unpleasant; 23 = long SOA, pleasant." (quoted as written; code 21 is described as "short SOA" upstream). No `events.tsv` is provided; the codes are in the `Status` channel.
+From the upstream DATA readme. At the start of each trial: 1 = target alone, 2 = homogeneous distractors, 3 = salient distractor. At target appearance: "11 = short SOA neutral; 12 = short SOA, unpleasant; 13 = short SOA, pleasant; 21 = short SOA neutral; 22 = long SOA, unpleasant; 23 = long SOA, pleasant." (quoted as written; code 21 is described as "short SOA" upstream). `*_events.tsv` list the triggers read from the low 8 bits of the `Status` channel; `task-pa_events.json` gives the code key.
 
 ## Conversion
 BDF files are copied without filtering, resampling or channel removal; only the header date, patient and recording fields were anonymised. Behavioural and eye tracking data (Experiments 1A, 2, 3A, 3B), the presentation logs and the DATA readme document are not included.

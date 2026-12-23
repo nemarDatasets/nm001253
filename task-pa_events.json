@@ -1,0 +1,26 @@
+{
+  "onset": {
+    "Description": "Onset of the trigger on the Status channel",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Not defined for triggers"
+  },
+  "sample": {
+    "Description": "Sample index, first sample is 0"
+  },
+  "value": {
+    "Description": "Low 8 bits of the BioSemi Status channel; meanings from the upstream DATA readme",
+    "Levels": {
+      "1": "target alone (trial start)",
+      "2": "homogeneous distractors (trial start)",
+      "3": "salient distractor (trial start)",
+      "11": "target onset: short SOA, neutral",
+      "12": "target onset: short SOA, unpleasant",
+      "13": "target onset: short SOA, pleasant",
+      "21": "target onset: code 21, described upstream as \"short SOA neutral\"",
+      "22": "target onset: long SOA, unpleasant",
+      "23": "target onset: long SOA, pleasant"
+    }
+  }
+}

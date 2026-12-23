@@ -1,6 +1,6 @@
 # Data accompanying: Ásgeirsson, Á.G. & Nieuwenhuis, S. (2017). No arousal-biased competition in focused visuospatial attention. Cognition, 168, 191-204.
 
-BIDS (raw) EEG dataset: 6 BioSemi BDF recordings from 6 participants, 8.8 hours in total (measured from the file headers), 256 Hz. It covers Experiment 1B of the article only.
+BIDS (raw) EEG dataset: 6 BioSemi BDF recordings from 6 participants, 8.8 hours in total (measured from the file headers), 256 Hz, 73 channels per recording. It covers Experiment 1B of the article only.
 
 ## Source
 Asgeirsson, A., Nieuwenhuis, S. "Data accompanying: Ásgeirsson, Á.G. & Nieuwenhuis, S. (2017). No arousal-biased competition in focused visuospatial attention. Cognition, 168, 191-204." figshare, version 2, DOI 10.6084/m9.figshare.5170567.v2, https://figshare.com/articles/dataset/Data_accompanying_sgeirsson_G_Nieuwenhuis_S_in_press_No_arousal-biased_competition_in_focused_visuospatial_attention_Cognition_/5170567/2. Licence CC-BY-4.0 (DataCite rights of the DOI). Article: https://doi.org/10.1016/j.cognition.2017.07.001 (accepted manuscript: https://hdl.handle.net/1887/73449).

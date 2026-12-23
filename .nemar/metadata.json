@@ -3,7 +3,7 @@
   "pipeline_stage": "validated",
   "title": "Data accompanying: Ásgeirsson, Á.G. & Nieuwenhuis, S. (2017). No arousal-biased competition in focused visuospatial attention. Cognition, 168, 191-204.",
   "description": "EEG recordings from an event-related potential experiment (Experiment 1B) accompanying a study on whether arousal biases competition in focused visuospatial attention. The BIDS deposit contains 6 Biosemi BDF recordings sampled at 256 Hz. The upstream record also holds behavioral and eye tracking data from other experiments, which are not part of this deposit.",
-  "methods_description": "EEG was recorded with a Biosemi system and stored as BDF files, sampled at 256 Hz. The files were converted to BIDS without changing the signal values.",
+  "methods_description": "EEG was recorded with a BioSemi system at 256 Hz and stored as BDF files. The files were converted to BIDS without changing the signal values.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {

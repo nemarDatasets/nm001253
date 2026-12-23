@@ -1,4 +1,9 @@
-1.0.1 2026-12-15
+1.0.2	2026-12-23
+  - Ethics approval statement quoted from the article (replaces the earlier exemption text).
+  - Rewrote README: Experiment 1B description, channel and trigger code key from the upstream DATA readme.
+  - EOG and external channels retyped; added LICENSE file.
+
+1.0.1	2026-12-15
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.
   - generated factual overview section from dataset metadata.
@@ -7,5 +12,5 @@
   - added factual at-a-glance summary.
   - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
 
-1.0.0 2026-12-06
+1.0.0	2026-12-06
   - NEMAR BIDS conversion of Data accompanying: Ásgeirsson, Á.G. & Nieuwenhuis, S. (2017). No arousal-biased competition in focused visuospatial attention. Cognition, 168, 191-204. (DOI 10.6084/m9.figshare.5170567.v2): recordings converted without altering the signals.

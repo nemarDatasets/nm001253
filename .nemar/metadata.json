@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data accompanying: Ásgeirsson, Á.G. & Nieuwenhuis, S. (2017). No arousal-biased competition in focused visuospatial attention. Cognition, 168, 191-204.",
-  "description": "This dataset contains BioSemi EEG recordings from six participants who performed a letter identification task in Experiment 1B of a study on arousal-biased competition in focused visuospatial attention. Each trial began with an emotionally arousing or neutral picture, followed by a target at a short (1200 ms) or long (1800 ms) interval. The recordings are released in BIDS format as raw BDF files with trigger events and channel annotations.",
-  "methods_description": "EEG was recorded with a BioSemi system at 256 Hz with 73 channels per recording: 64 scalp channels, horizontal and vertical EOG, external channels, and a Status trigger channel. Only 17 scalp electrodes plus mastoids carried signal. Participants identified letters after emotionally arousing or neutral pictures at short or long intervals. Triggers were read from the low 8 bits of the Status channel and checked against the authors' task logs.",
+  "description": "EEG recordings from six participants performing a letter identification task preceded by emotionally arousing (pleasant or unpleasant) or neutral pictures, with short (1200 ms) or long (1800 ms) intervals. The data correspond to Experiment 1B of a study testing whether arousal biases competition in focused visuospatial attention. Recordings are raw 256 Hz BioSemi BDF files with 73 channels, including EOG and trigger channels.",
+  "methods_description": "BioSemi ActiveTwo EEG recorded at 256 Hz from 64 scalp channels (17 used by the authors), horizontal and vertical EOG, and external channels, with a Status trigger channel. Triggers encode SOA and picture category (neutral, pleasant, unpleasant) as well as target-alone, homogeneous-distractor and salient-distractor conditions. Data are raw, with no filtering or downsampling applied.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,13 +27,16 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D001143"
     },
     {
+      "term": "Emotions",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004644"
+    },
+    {
       "term": "visuospatial attention"
     },
     {
-      "term": "emotional pictures"
-    },
-    {
-      "term": "letter identification"
+      "term": "letter identification task"
     }
   ],
   "related_identifiers": [
@@ -74,5 +77,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "876ae2322473299735457a7a93ad986ebcf00ece1ab552a456e984e5c86b6623"
+  "source_hash": "f3178e271cda5b1cfc48dfc37f4f16410711d9b9061e84a6a4d3a7feb16b60c6"
 }

@@ -1,12 +1,14 @@
 # Data accompanying: Ásgeirsson, Á.G. & Nieuwenhuis, S. (2017). No arousal-biased competition in focused visuospatial attention. Cognition, 168, 191-204.
 
-BIDS (raw) EEG dataset: 6 BioSemi BDF recordings from 6 participants, 8.7789 hours in total (measured from the file headers), 256 Hz, 73 channels per recording. It covers Experiment 1B of the article only.
+**Raw human EEG from the Experiment 1B letter identification task**
+
+This BIDS subset contains all six BioSemi BDF recordings from six participants and 6,564 trigger events. The recordings span 8.7789 hours at 256 Hz, with 73 channels per file. The other four experiments and the separate task logs are excluded.
 
 ## Source
 Asgeirsson, A., Nieuwenhuis, S. "Data accompanying: Ásgeirsson, Á.G. & Nieuwenhuis, S. (2017). No arousal-biased competition in focused visuospatial attention. Cognition, 168, 191-204." figshare, version 2, DOI 10.6084/m9.figshare.5170567.v2, https://figshare.com/articles/dataset/Data_accompanying_sgeirsson_G_Nieuwenhuis_S_in_press_No_arousal-biased_competition_in_focused_visuospatial_attention_Cognition_/5170567/2. Licence CC-BY-4.0 (DataCite rights of the DOI). Article: https://doi.org/10.1016/j.cognition.2017.07.001 (accepted manuscript: https://hdl.handle.net/1887/73449).
 
 ## Experiment 1B
-Six participants (5 female, aged 21-24) performed a letter identification task preceded by emotionally arousing or neutral pictures, with a short (1200 ms) or long (1800 ms) interval. The article analyses channels CP1, CPz and CP2.
+Six participants (5 female, aged 21-24) performed a letter identification task preceded by emotionally arousing or neutral pictures, with a short (1200 ms) or long (1800 ms) interval. The interval runs from picture offset to letter onset. The article analyses channels CP1, CPz and CP2.
 
 ## Labels
 `task-pa` identifies the Experiment 1B letter identification task. The label comes from the PA prefix of the EEG filenames.
@@ -31,12 +33,14 @@ The upstream DATA readme states that channel F5 was switched with Pz because of 
 | 21 / 22 / 23 | long SOA with a neutral / pleasant / unpleasant picture |
 | 1 / 2 / 3 | target alone / homogeneous distractors / salient distractor |
 
-The key comes from the authors' Experiment 1B task logs in the same figshare record (`soa`, `picCategory` and `condition` columns, 576 trials per participant). It agrees with the logs in all 3282 trials present in the recordings; the `sub-2` recording holds the last 402 of its 576 trials. In every trial the 11-23 marker comes first and the 1-3 marker follows about 2.2 s (short SOA) or 2.8 s (long SOA) later.
+The authors' Experiment 1B logs contain 576 trials per participant. The `soa` column codes short and long trials as 0.7 and 1.3 respectively. These values differ from the 1.2 and 1.8 s picture-offset intervals in section 4.1.2 of the paper. The key uses the order of the markers and the corresponding `soa`, `picCategory` and `condition` entries. All 3,282 recorded marker pairs match the logs. Five recordings contain all 576 pairs each. The remaining recording contains the last 402 pairs, leaving 174 logged trials without corresponding markers. In every trial the 11-23 marker comes first and the 1-3 marker follows about 2.2 s (short SOA) or 2.8 s (long SOA) later.
 
 The upstream DATA readme gives a different key, which the logs do not support. It places 1-3 at the start of the trial and 11-23 at target appearance, and reads: "11 = short SOA neutral; 12 = short SOA, unpleasant; 13 = short SOA, pleasant; 21 = short SOA neutral; 22 = long SOA, unpleasant; 23 = long SOA, pleasant."
 
 ## Conversion
-All six BDF recordings from `EEG_DATA.zip` retain the original 256 Hz samples and channels. The patient, recording, start date and start time fields were anonymised. Recording durations count all one-second BDF records. The paper describes offline downsampling to 100 Hz, filtering, epoching and artifact correction for analysis. Those processing steps were not applied to the BDF files here. The separate `DATA.zip` archive was excluded. Behavioural and eye tracking data (Experiments 1A, 2, 3A, 3B), the 24 Experiment 1B task logs and the single DATA readme document are not included.
+All six BDF recordings from `EEG_DATA.zip` retain the original 256 Hz samples and channels. The patient, recording, start date and start time fields were anonymised. Recording durations count all one-second BDF records. The paper describes offline downsampling to 100 Hz, filtering, epoching and artifact correction for analysis. Those processing steps were not applied to the BDF files here. The event tables describe recorded triggers only.
+
+The conversion omitted the 24 Experiment 1B text logs in `EEG_DATA.zip` and the behavioural and eye tracking files for Experiments 1A, 2, 3A and 3B in `DATA.zip`. Both archives contain the same DATA readme document. Neither copy is included.
 
 ## Ethics
 From the article (General Method): "The study was approved by the Ethics Committee of the Institute of Psychology at Leiden University (CEP number 9501177439)."

@@ -1,3 +1,7 @@
+1.0.7	2026-12-26
+  - Identify the Experiment 1B letter identification EEG subset in the dataset description and README.
+  - Document the contents of both Figshare archives, trigger coverage and the distinction between task log values and picture-offset intervals.
+
 1.0.6	2026-12-26
   - README lists omitted Experiment 1B files and clarifies the authors’ exclusion of practice trials from analysis.
 

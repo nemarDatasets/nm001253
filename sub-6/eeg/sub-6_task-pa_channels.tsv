@@ -71,4 +71,4 @@ EXG5	MISC	uV	0.0	52.0	External channel; placement not documented per channel ups
 EXG6	MISC	uV	0.0	52.0	External channel; placement not documented per channel upstream	256	good	n/a
 EXG7	MISC	uV	0.0	52.0	External channel; placement not documented per channel upstream	256	bad	near-flat (about 0.2 uV SD at 1-40 Hz) in sampled segments
 EXG8	MISC	uV	0.0	52.0	External channel; placement not documented per channel upstream	256	bad	near-flat (about 0.2 uV SD at 1-40 Hz) in sampled segments
-Status	TRIG	n/a	0.0	52.0	Trigger	256	good	n/a
+Status	TRIG	n/a	n/a	n/a	Trigger	256	good	n/a

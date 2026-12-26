@@ -11,7 +11,7 @@ Six participants (5 female, aged 21-24) performed a letter identification task p
 ## Labels
 `task-pa` identifies the Experiment 1B letter identification task. The label comes from the PA prefix of the EEG filenames.
 
-`sub-2`..`sub-7` are the upstream participant numbers. The upstream DATA readme states that participant 1 was used to test the setup and was not included. No participant-level demographics are released.
+`sub-2`..`sub-7` are the upstream participant numbers. The upstream DATA readme states that participant 1 was used to test the setup and was not included. The authors state that the BDF files include practice trials, which they excluded from analysis. No participant-level demographics are released.
 
 ## Channels
 64 scalp EEG channels, `EXG1`/`EXG2` horizontal EOG, `EXG3`/`EXG4` vertical EOG, `EXG5`-`EXG8` external channels without a per-channel description upstream, and the BioSemi `Status` trigger channel. Channel names are left as stored in the files.
@@ -36,7 +36,7 @@ The key comes from the authors' Experiment 1B task logs in the same figshare rec
 The upstream DATA readme gives a different key, which the logs do not support. It places 1-3 at the start of the trial and 11-23 at target appearance, and reads: "11 = short SOA neutral; 12 = short SOA, unpleasant; 13 = short SOA, pleasant; 21 = short SOA neutral; 22 = long SOA, unpleasant; 23 = long SOA, pleasant."
 
 ## Conversion
-All six BDF recordings from `EEG_DATA.zip` retain the original 256 Hz samples and channels. The patient, recording, start date and start time fields were anonymised. Recording durations count all one-second BDF records. The paper describes offline downsampling to 100 Hz, filtering, epoching and artifact correction for analysis. Those processing steps were not applied to the BDF files here. The separate `DATA.zip` archive was excluded. Behavioural and eye tracking data (Experiments 1A, 2, 3A, 3B), the presentation logs and the DATA readme document are not included.
+All six BDF recordings from `EEG_DATA.zip` retain the original 256 Hz samples and channels. The patient, recording, start date and start time fields were anonymised. Recording durations count all one-second BDF records. The paper describes offline downsampling to 100 Hz, filtering, epoching and artifact correction for analysis. Those processing steps were not applied to the BDF files here. The separate `DATA.zip` archive was excluded. Behavioural and eye tracking data (Experiments 1A, 2, 3A, 3B), the 24 Experiment 1B task logs and the single DATA readme document are not included.
 
 ## Ethics
 From the article (General Method): "The study was approved by the Ethics Committee of the Institute of Psychology at Leiden University (CEP number 9501177439)."

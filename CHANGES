@@ -1,3 +1,6 @@
+1.0.6	2026-12-26
+  - README lists omitted Experiment 1B files and clarifies the authors’ exclusion of practice trials from analysis.
+
 1.0.5	2026-12-26
   - EEG sidecars now count the full duration of each BDF and describe the BioSemi reference and ground.
   - Channel tables remove filter cutoffs from the unfiltered Status channel.

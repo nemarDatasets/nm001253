@@ -1,3 +1,7 @@
+1.0.4	2026-12-26
+  - task-pa_events.json: trigger key corrected against the authors' task logs (12/22 pleasant, 13/23 unpleasant, 21 long SOA neutral; the 11-23 marker comes first in each trial, the 1-3 marker second).
+  - README: trigger section gives the corrected key and states how it differs from the upstream DATA readme. Event files and recordings unchanged.
+
 1.0.3	2026-12-26
   - channels.tsv: the 47 scalp channels that were not recorded according to the article are marked bad, as are near-flat channels (EXG7, EXG8; P1 in sub-3).
   - channels.tsv: sub-7 F5/Pz electrode switch documented per channel.

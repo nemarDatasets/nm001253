@@ -10,17 +10,17 @@
     "Description": "Sample index, first sample is 0"
   },
   "value": {
-    "Description": "Low 8 bits of the BioSemi Status channel; meanings from the upstream DATA readme",
+    "Description": "Low 8 bits of the BioSemi Status channel. Key checked against the authors' Experiment 1B task logs; it differs from the upstream DATA readme (see README, Trigger codes)",
     "Levels": {
-      "1": "target alone (trial start)",
-      "2": "homogeneous distractors (trial start)",
-      "3": "salient distractor (trial start)",
-      "11": "target onset: short SOA, neutral",
-      "12": "target onset: short SOA, unpleasant",
-      "13": "target onset: short SOA, pleasant",
-      "21": "target onset: code 21, described upstream as \"short SOA neutral\"",
-      "22": "target onset: long SOA, unpleasant",
-      "23": "target onset: long SOA, pleasant"
+      "1": "condition marker, second marker of the trial: target alone",
+      "2": "condition marker, second marker of the trial: homogeneous distractors",
+      "3": "condition marker, second marker of the trial: salient distractor",
+      "11": "first marker of the trial: short SOA, neutral picture",
+      "12": "first marker of the trial: short SOA, pleasant picture",
+      "13": "first marker of the trial: short SOA, unpleasant picture",
+      "21": "first marker of the trial: long SOA, neutral picture",
+      "22": "first marker of the trial: long SOA, pleasant picture",
+      "23": "first marker of the trial: long SOA, unpleasant picture"
     }
   }
 }

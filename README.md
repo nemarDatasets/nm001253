@@ -19,7 +19,17 @@ Only 17 of the 64 scalp channels carry EEG. The article states: "Recordings were
 The upstream DATA readme states that channel F5 was switched with Pz because of a faulty electrode. In the files this is visible only in `sub-7`, where F5 carries EEG and Pz does not; there F5 is marked `good` and Pz `bad`. In `sub-3`, P1 is near-flat and marked `bad`. EXG7 and EXG8 are near-flat in all recordings and marked `bad`. These checks used six one-minute segments per recording.
 
 ## Trigger codes (Status channel)
-From the upstream DATA readme. At the start of each trial: 1 = target alone, 2 = homogeneous distractors, 3 = salient distractor. At target appearance: "11 = short SOA neutral; 12 = short SOA, unpleasant; 13 = short SOA, pleasant; 21 = short SOA neutral; 22 = long SOA, unpleasant; 23 = long SOA, pleasant." (quoted as written; code 21 is described as "short SOA" upstream). `*_events.tsv` list the triggers read from the low 8 bits of the `Status` channel; `task-pa_events.json` gives the code key.
+`*_events.tsv` list the triggers read from the low 8 bits of the `Status` channel. `task-pa_events.json` gives this key:
+
+| Code | Meaning |
+|---|---|
+| 11 / 12 / 13 | short SOA with a neutral / pleasant / unpleasant picture |
+| 21 / 22 / 23 | long SOA with a neutral / pleasant / unpleasant picture |
+| 1 / 2 / 3 | target alone / homogeneous distractors / salient distractor |
+
+The key comes from the authors' Experiment 1B task logs in the same figshare record (`soa`, `picCategory` and `condition` columns, 576 trials per participant). It agrees with the logs in all 3282 trials present in the recordings; the `sub-2` recording holds the last 402 of its 576 trials. In every trial the 11-23 marker comes first and the 1-3 marker follows about 2.2 s (short SOA) or 2.8 s (long SOA) later.
+
+The upstream DATA readme gives a different key, which the logs do not support. It places 1-3 at the start of the trial and 11-23 at target appearance, and reads: "11 = short SOA neutral; 12 = short SOA, unpleasant; 13 = short SOA, pleasant; 21 = short SOA neutral; 22 = long SOA, unpleasant; 23 = long SOA, pleasant."
 
 ## Conversion
 BDF files are copied without filtering, resampling or channel removal; only the header date, patient and recording fields were anonymised. Behavioural and eye tracking data (Experiments 1A, 2, 3A, 3B), the presentation logs and the DATA readme document are not included.

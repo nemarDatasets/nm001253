@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data accompanying: Ásgeirsson, Á.G. & Nieuwenhuis, S. (2017). No arousal-biased competition in focused visuospatial attention. Cognition, 168, 191-204.",
-  "description": "Raw BIDS-formatted EEG recordings from Experiment 1B of a study on whether emotional arousal biases competition in focused visuospatial attention. Six participants performed a letter identification task preceded by emotionally arousing or neutral pictures, with short or long intervals and different distractor conditions. The recordings are BioSemi BDF files with 64 scalp channels, EOG and external channels, and trigger codes on the Status channel.",
-  "methods_description": "EEG was recorded with a BioSemi system at 256 Hz (73 channels: 64 scalp, horizontal and vertical EOG, external channels, Status trigger channel). Participants identified a target letter after emotionally arousing or neutral pictures, with short (1200 ms) or long (1800 ms) intervals and target-alone, homogeneous-distractor or salient-distractor displays. BDF files were copied without filtering or resampling; only header identifying fields were anonymised.",
+  "description": "Raw BIDS-formatted BioSemi EEG recordings from Experiment 1B of Ásgeirsson and Nieuwenhuis (2017), with six participants and about 8.8 hours of data in total. Participants performed a letter identification task preceded by emotionally arousing or neutral pictures, at short or long picture-target intervals. The study tested whether arousal biases competition in focused visuospatial attention.",
+  "methods_description": "EEG was recorded with a BioSemi system at 256 Hz, using 64 scalp channel slots (17 scalp electrodes carrying EEG, plus mastoids), horizontal and vertical EOG, and external channels. Participants performed a letter identification task after neutral or arousing pictures, with 1200 ms or 1800 ms intervals. Triggers were recorded on the Status channel. BDF files were copied without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,20 +17,16 @@
       "term": "EEG"
     },
     {
-      "term": "Attention",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
+      "term": "attention"
     },
     {
-      "term": "Arousal",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001143"
+      "term": "arousal"
+    },
+    {
+      "term": "emotion"
     },
     {
       "term": "visuospatial attention"
-    },
-    {
-      "term": "emotional pictures"
     },
     {
       "term": "letter identification task"
@@ -74,5 +70,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "a6422c2f71dfb56914ff8d01e4f7649ad3853a3a7ecd4af28fa5add267467030"
+  "source_hash": "33aec15892e8f06bfefbb2b7932a2a7f2ca9356b092fca368cac41a2eb3569e9"
 }

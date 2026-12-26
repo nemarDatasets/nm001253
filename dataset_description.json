@@ -24,5 +24,6 @@
   "EthicsApprovals": [
     "The study was approved by the Ethics Committee of the Institute of Psychology at Leiden University (CEP number 9501177439)."
   ],
-  "Description": "Raw human EEG from the Experiment 1B letter identification task. Six participants viewed neutral or emotionally arousing pictures before identifying a letter. This BIDS subset contains all six BioSemi BDF recordings and their trigger events."
+  "Description": "Raw human EEG from the Experiment 1B letter identification task. Six participants viewed neutral or emotionally arousing pictures before identifying a letter. This BIDS subset contains all six BioSemi BDF recordings and their trigger events.",
+  "DatasetDOI": "10.82901/nemar.nm001253"
 }

@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data accompanying: Ásgeirsson, Á.G. & Nieuwenhuis, S. (2017). No arousal-biased competition in focused visuospatial attention. Cognition, 168, 191-204.",
-  "description": "Raw BioSemi EEG recordings from Experiment 1B of a study on arousal-biased competition in focused visuospatial attention. Six participants viewed neutral or emotionally arousing pictures at a short or long interval before identifying a target letter. The BIDS subset contains six BDF recordings (73 channels, 256 Hz) with trigger events from the Status channel.",
-  "methods_description": "EEG was recorded with a BioSemi system at 256 Hz from 64 scalp channels (17 used by the authors) plus horizontal and vertical EOG and external channels. Participants performed a letter identification task preceded by neutral, pleasant or unpleasant pictures, with short (1200 ms) or long (1800 ms) picture-offset-to-letter intervals. Triggers were read from the low 8 bits of the Status channel.",
+  "description": "Raw BioSemi EEG recordings from Experiment 1B of a study on arousal-biased competition in focused visuospatial attention. Six participants viewed emotionally arousing or neutral pictures before identifying a target letter, with short or long intervals between picture offset and letter onset. The BIDS subset includes six BDF recordings at 256 Hz with 73 channels and 6,564 trigger events.",
+  "methods_description": "EEG was recorded with a BioSemi system at 256 Hz (64 scalp channels, 4 EOG channels, 4 external channels and a Status trigger channel). Participants performed a letter identification task preceded by neutral, pleasant or unpleasant pictures, with short (1200 ms) or long (1800 ms) picture-offset-to-letter intervals. Triggers were read from the low 8 bits of the Status channel.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,10 +30,10 @@
       "term": "emotion"
     },
     {
-      "term": "letter identification"
+      "term": "visuospatial attention"
     },
     {
-      "term": "visuospatial attention"
+      "term": "letter identification"
     }
   ],
   "related_identifiers": [
@@ -64,7 +64,7 @@
     "eeg"
   ],
   "sizes": [
-    "1.65 GB (8 files)"
+    "1.65 GB (7 files)"
   ],
   "formats": [
     ".bdf",
@@ -74,5 +74,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "11dda92b5ad04975c7c9ae5e1a5568b813749165c9a3415b096a1ba962088a6c"
+  "source_hash": "4c2912897174e5b6ce9672b84961f2ed53e07d436795a2fe99eb7073020a87f7"
 }

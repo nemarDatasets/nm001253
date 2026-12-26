@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001253-blue)](https://doi.org/10.82901/nemar.nm001253)
+
 # Data accompanying: Ásgeirsson, Á.G. & Nieuwenhuis, S. (2017). No arousal-biased competition in focused visuospatial attention. Cognition, 168, 191-204.
 
 **Raw human EEG from the Experiment 1B letter identification task**

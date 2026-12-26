@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data accompanying: Ásgeirsson, Á.G. & Nieuwenhuis, S. (2017). No arousal-biased competition in focused visuospatial attention. Cognition, 168, 191-204.",
-  "description": "EEG recordings from six participants performing a letter identification task in Experiment 1B of a study on arousal-biased competition in focused visuospatial attention. Trials were preceded by emotionally arousing or neutral pictures at short (1200 ms) or long (1800 ms) intervals. Data are BioSemi BDF recordings at 256 Hz with 73 channels, accompanied by trigger event files.",
-  "methods_description": "BioSemi EEG was recorded at 256 Hz from 64 scalp channels, horizontal and vertical EOG, and external channels, plus a Status trigger channel. Participants performed a letter identification task preceded by neutral, pleasant or unpleasant pictures with short or long SOA. Triggers were read from the low 8 bits of the Status channel and checked against the authors' task logs.",
+  "description": "Raw BioSemi EEG recordings from Experiment 1B of a study on arousal-biased competition in focused visuospatial attention. Six participants viewed neutral or emotionally arousing pictures at a short or long interval before identifying a target letter. The BIDS subset contains six BDF recordings (73 channels, 256 Hz) with trigger events from the Status channel.",
+  "methods_description": "EEG was recorded with a BioSemi system at 256 Hz from 64 scalp channels (17 used by the authors) plus horizontal and vertical EOG and external channels. Participants performed a letter identification task preceded by neutral, pleasant or unpleasant pictures, with short (1200 ms) or long (1800 ms) picture-offset-to-letter intervals. Triggers were read from the low 8 bits of the Status channel.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,13 +27,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D001143"
     },
     {
-      "term": "visuospatial attention"
-    },
-    {
-      "term": "emotional pictures"
+      "term": "emotion"
     },
     {
       "term": "letter identification"
+    },
+    {
+      "term": "visuospatial attention"
     }
   ],
   "related_identifiers": [
@@ -74,5 +74,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "a72abe5cf1b991b8377298075ff5859894614390895bc20b7a215b2711626aee"
+  "source_hash": "11dda92b5ad04975c7c9ae5e1a5568b813749165c9a3415b096a1ba962088a6c"
 }

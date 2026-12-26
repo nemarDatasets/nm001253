@@ -1,3 +1,8 @@
+1.0.3	2026-12-26
+  - channels.tsv: the 47 scalp channels that were not recorded according to the article are marked bad, as are near-flat channels (EXG7, EXG8; P1 in sub-3).
+  - channels.tsv: sub-7 F5/Pz electrode switch documented per channel.
+  - README: channel section states which electrodes carry EEG; quality-control report regenerated.
+
 1.0.2	2026-12-23
   - Ethics approval statement quoted from the article (replaces the earlier exemption text).
   - Rewrote README: Experiment 1B description, channel and trigger code key from the upstream DATA readme.

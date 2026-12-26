@@ -1,74 +1,74 @@
 name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
-Fp1	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-AF7	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-AF3	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-F1	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
+Fp1	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
+AF7	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
+AF3	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
+F1	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
 F3	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-F5	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	Upstream DATA readme: F5 was switched with Pz because of a faulty electrode; names kept as in the file
-F7	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-FT7	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-FC5	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-FC3	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-FC1	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-C1	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
+F5	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
+F7	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
+FT7	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
+FC5	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
+FC3	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
+FC1	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
+C1	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
 C3	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-C5	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-T7	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-TP7	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-CP5	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
+C5	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
+T7	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
+TP7	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
+CP5	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
 CP3	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
 CP1	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-P1	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
+P1	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	near-flat (about 0.6 uV SD at 1-40 Hz) in sampled segments
 P3	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-P5	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-P7	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-P9	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-PO7	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-PO3	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-O1	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-Iz	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
+P5	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
+P7	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
+P9	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
+PO7	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
+PO3	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
+O1	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
+Iz	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
 Oz	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-POz	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
+POz	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
 Pz	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	Upstream DATA readme: F5 was switched with Pz because of a faulty electrode; names kept as in the file
 CPz	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-Fpz	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-Fp2	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-AF8	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-AF4	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-AFz	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
+Fpz	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
+Fp2	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
+AF8	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
+AF4	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
+AFz	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
 Fz	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-F2	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
+F2	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
 F4	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-F6	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-F8	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-FT8	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-FC6	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-FC4	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-FC2	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-FCz	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
+F6	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
+F8	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
+FT8	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
+FC6	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
+FC4	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
+FC2	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
+FCz	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
 Cz	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-C2	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
+C2	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
 C4	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-C6	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-T8	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-TP8	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-CP6	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
+C6	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
+T8	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
+TP8	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
+CP6	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
 CP4	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
 CP2	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
 P2	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
 P4	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-P6	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-P8	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-P10	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-PO8	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-PO4	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
-O2	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	good	n/a
+P6	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
+P8	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
+P10	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
+PO8	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
+PO4	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
+O2	EEG	uV	0.0	52.0	ElectroEncephaloGram	256	bad	not among the 17 scalp electrodes recorded according to the article
 EXG1	EOG	uV	0.0	52.0	Horizontal EOG (upstream DATA readme)	256	good	n/a
 EXG2	EOG	uV	0.0	52.0	Horizontal EOG (upstream DATA readme)	256	good	n/a
 EXG3	EOG	uV	0.0	52.0	Vertical EOG (upstream DATA readme)	256	good	n/a
 EXG4	EOG	uV	0.0	52.0	Vertical EOG (upstream DATA readme)	256	good	n/a
 EXG5	MISC	uV	0.0	52.0	External channel; placement not documented per channel upstream	256	good	n/a
 EXG6	MISC	uV	0.0	52.0	External channel; placement not documented per channel upstream	256	good	n/a
-EXG7	MISC	uV	0.0	52.0	External channel; placement not documented per channel upstream	256	good	n/a
-EXG8	MISC	uV	0.0	52.0	External channel; placement not documented per channel upstream	256	good	n/a
+EXG7	MISC	uV	0.0	52.0	External channel; placement not documented per channel upstream	256	bad	near-flat (about 0.2 uV SD at 1-40 Hz) in sampled segments
+EXG8	MISC	uV	0.0	52.0	External channel; placement not documented per channel upstream	256	bad	near-flat (about 0.2 uV SD at 1-40 Hz) in sampled segments
 Status	TRIG	n/a	0.0	52.0	Trigger	256	good	n/a

@@ -11,4 +11,4 @@ Automated signal quality and feasibility summary for `Data accompanying: Ásgeir
 - **Total Recording Duration**: 8.7789 hours
 - **Sampling Frequencies (Hz)**: 256.0
 - **Channel Counts**: {'min': 73, 'max': 73, 'median': 73.0, 'unique': [73]}
-- **Bad Channel Fraction**: 0.0000
+- **Bad Channel Fraction**: 0.6735

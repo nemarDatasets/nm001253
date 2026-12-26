@@ -1,6 +1,6 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-23T19:14:14+00:00",
+  "generated_at": "2026-12-26T00:22:06+00:00",
   "dataset_id": "nm001253",
   "dataset_title": "Data accompanying: \u00c1sgeirsson, \u00c1.G. & Nieuwenhuis, S. (2017). No arousal-biased competition in focused visuospatial attention. Cognition, 168, 191-204.",
   "modality": "eeg",
@@ -23,7 +23,7 @@
       73
     ]
   },
-  "bad_channel_fraction": 0.0,
+  "bad_channel_fraction": 0.673516,
   "corrupt_recordings": 0,
   "all_nan_recordings": 0,
   "all_flatline_recordings": 0,
@@ -206,7 +206,7 @@
       "study": "NemarBidsEeg",
       "task": "Other",
       "device": "EEG",
-      "report": "nemarbidseeg/nemarbidseeg_light_20261223T191408Z_validation.html",
+      "report": "nemarbidseeg/nemarbidseeg_light_20261226T002159Z_validation.html",
       "snapshot_key": "nemarbidseeg_light",
       "figures": {},
       "primary": null,
@@ -224,36 +224,36 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "e04e35b9f5f0750e",
+      "cache_root": "1ca3ff6fa870e33a",
       "complete": true
     },
-    "generated_at": "2026-12-23T19:14:08+00:00",
-    "invocation_id": "d074c5540c73445092946ddb8507c794",
+    "generated_at": "2026-12-26T00:21:59+00:00",
+    "invocation_id": "c74d68beaa27460488eb66e307740dd1",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.00023731589317321777,
-        "overview": 0.0006977468729019165,
-        "data_volume": 0.003298252820968628,
-        "study_overview": 0.2646002918481827,
-        "sensor3d": 0.00013791024684906006,
-        "events": 0.009064286947250366,
-        "evoked": 3.248453140258789e-06,
-        "decoding": 2.0116567611694336e-06,
-        "drop_grid": 1.9222497940063477e-06,
-        "encoding": 1.996755599975586e-06,
-        "connectivity": 2.16066837310791e-06,
-        "config": 0.005497828125953674,
-        "runtime": 0.00012883543968200684
+        "verdict": 0.0002459585666656494,
+        "overview": 0.0007072389125823975,
+        "data_volume": 0.002709716558456421,
+        "study_overview": 0.3882017135620117,
+        "sensor3d": 0.0005655139684677124,
+        "events": 0.01661236584186554,
+        "evoked": 5.558133125305176e-06,
+        "decoding": 3.159046173095703e-06,
+        "drop_grid": 2.995133399963379e-06,
+        "encoding": 2.8461217880249023e-06,
+        "connectivity": 3.516674041748047e-06,
+        "config": 0.010299056768417358,
+        "runtime": 0.00021927058696746826
       },
       "subject_compute": {},
       "extractor_prepare": {},
       "cluster": "auto",
       "mode": "cached",
-      "recorded_at": "2026-12-23T19:14:08+00:00",
+      "recorded_at": "2026-12-26T00:21:59+00:00",
       "context": {
         "study": "NemarBidsEeg",
         "task": null,
@@ -261,19 +261,19 @@
         "cluster": "auto",
         "analysis": "cdae9faa331f4af15da0ff50b943343f9f7714ae841aa309137813245dd8c59c"
       },
-      "total_s": 0.7021378725767136,
-      "accounted_s": 0.5905979126691818,
-      "overhead_s": 0.11153995990753174,
+      "total_s": 1.4427739530801773,
+      "accounted_s": 1.2945466786623,
+      "overhead_s": 0.1482272744178772,
       "phases": {
-        "events loading (Study.run)": 0.23912744224071503,
-        "events url map": 0.007866665720939636,
-        "figures build": 0.0018730014562606812,
-        "verdict": 0.00022202730178833008,
-        "report + figures": 0.34150877594947815
+        "events loading (Study.run)": 0.7746798098087311,
+        "events url map": 0.012547105550765991,
+        "figures build": 0.015618547797203064,
+        "verdict": 0.0004920661449432373,
+        "report + figures": 0.49120914936065674
       },
       "steps": {}
     },
-    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261223T191408Z_validation.single.html"
+    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261226T002159Z_validation.single.html"
   },
   "failures": []
 }
